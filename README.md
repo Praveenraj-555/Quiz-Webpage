@@ -36,10 +36,11 @@ To create a beginner-friendly quiz system that demonstrates:
 
 
 ## 📂 Folder Structure
-
+```bash
 quiz-app/
 │
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
